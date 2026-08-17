@@ -1,0 +1,31 @@
+GET http://localhost:4004/odata/v4/librarysrv/Bookset
+
+###
+
+GET http://localhost:4004/odata/v4/librarysrv/Bookset(550e8400-e29b-41d4-a716-446655440008)
+
+###
+POST http://localhost:4004/odata/v4/librarysrv/Bookset
+Content-Type: application/json
+
+{
+      "title": "CAPM Development",
+      "author": "MISHRA RAM PRASAd",
+      "price": -47.99,
+      "publishedDate": "2024-01-15T10:30:00Z",
+      "digitalCopy": true   
+}
+###
+PUT  http://localhost:4004/odata/v4/librarysrv/Bookset(550e8400-e29b-41d4-a716-446655440006)
+Content-Type: application/json
+
+{
+      "title": "AI/ML for Developer",
+      "author": "Sophia kandierson",
+      "price": 90.99,
+      "publishedDate": "2025-05-10T08:10:00Z",
+      "digitalCopy": false
+}
+###
+
+DELETE http://localhost:4004/odata/v4/librarysrv/Bookset(550e8400-e29b-41d4-a716-446655440008)
